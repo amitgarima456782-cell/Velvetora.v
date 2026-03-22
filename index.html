@@ -1,105 +1,13 @@
+<!-- Updated index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Velvetora.v | Luxury Redefined</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        :root {
-            --purple-main: #4b0082;
-            --purple-light: #6a0dad;
-            --gold: #d4af37;
-            --white: #ffffff;
-            --soft-bg: #f8f4ff;
-        }
-
-        body { font-family: 'Poppins', sans-serif; background-color: var(--soft-bg); }
-        .velvet-text { font-family: 'Playfair Display', serif; color: var(--purple-main); }
-        
-        /* Header & Nav */
-        .navbar { background: var(--purple-main); box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .nav-link, .navbar-brand { color: var(--gold) !important; }
-        .cart-badge { background: var(--gold); color: var(--purple-main); border-radius: 50%; padding: 2px 6px; font-size: 12px; position: absolute; top: 0; right: 0; }
-
-        /* Product Cards */
-        .product-card { border: none; border-radius: 15px; transition: 0.3s; background: white; overflow: hidden; }
-        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(75,0,130,0.1); }
-        .btn-purple { background: var(--purple-main); color: var(--gold); border: none; }
-        .btn-purple:hover { background: var(--purple-light); color: white; }
-
-        /* Sliding Cart Sidebar */
-        #cartSidebar {
-            position: fixed; right: -400px; top: 0; width: 350px; height: 100%;
-            background: white; z-index: 1050; transition: 0.4s; padding: 20px;
-            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
-        }
-        #cartSidebar.active { right: 0; }
-
-        /* Admin Section */
-        #adminSection { background: #eee; border-radius: 10px; padding: 20px; margin-top: 50px; display: none; }
-
-        /* Meesho Style Modal */
-        .product-view-img { width: 100%; border-radius: 10px; object-fit: cover; }
-    </style>
+    <title>Velvetora</title>
 </head>
 <body>
-
-<nav class="navbar navbar-expand-lg sticky-top">
-    <div class="container">
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <a class="navbar-brand velvet-text fw-bold" href="#">Velvetora.v</a>
-        <div class="d-flex align-items-center order-lg-last">
-            <div class="position-relative me-3" onclick="toggleCart()" style="cursor:pointer">
-                <i class="fa-solid fa-cart-shopping fs-4 text-white"></i>
-                <span class="cart-badge" id="cartCount">0</span>
-            </div>
-            <button class="btn btn-sm btn-outline-light" onclick="toggleAdmin()">Admin</button>
-        </div>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<section id="home" class="py-5 text-center text-white" style="background: linear-gradient(rgba(75,0,130,0.7), rgba(75,0,130,0.7)), url('https://images.unsplash.com/photo-1513519245088-0e12902e35ca?auto=format&fit=crop&w=1200') center/cover;">
-    <div class="container py-5">
-        <h1 class="display-4 velvet-text" style="color: var(--gold);">Exquisite Hampers</h1>
-        <p>Jewellery, Stationery & Custom Gifts</p>
-        <button class="btn btn-lg btn-purple px-4 mt-3">Shop Now</button>
-    </div>
-</section>
-
-<div class="container my-5" id="shop">
-    <h2 class="text-center velvet-text mb-4">Our Collection</h2>
-    <div class="row g-4" id="productDisplay">
-        </div>
-</div>
-
-<div class="container" id="adminSection">
-    <h3 class="velvet-text">Admin Dashboard - Add Product</h3>
-    <form id="addProductForm" class="row g-3">
-        <div class="col-md-6"><input type="text" id="pName" class="form-control" placeholder="Product Name" required></div>
-        <div class="col-md-3"><input type="number" id="pPrice" class="form-control" placeholder="Price" required></div>
-        <div class="col-md-3"><input type="text" id="pImg" class="form-control" placeholder="Image URL" required></div>
-        <div class="col-12"><textarea id="pDesc" class="form-control" placeholder="Description"></textarea></div>
-        <div class="col-12"><button type="submit" class="btn btn-purple">List Product</button></div>
-    </form>
-</div>
-
-<div id="cartSidebar">
-    <div class="d-flex justify-content-between align-items-center mb-4">
-        <h4 class="velvet-text">Your Cart</h4>
-        <button class="btn-close" onclick="toggleCart()"></button>
-    </div>
-    <div id="cartItems"></div>
-    <hr>
-    <h5>Total: ₹<span id="cartTotal">0</span></h5>
-    <button class="btn btn-purple w-100 mt-3" onclick="show
+    <h1>Welcome to Velvetora!</h1>
+    <p>This is the main page of the Velvetora application.</p>
+</body>
+</html>
